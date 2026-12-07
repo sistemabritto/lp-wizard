@@ -11,7 +11,7 @@ descricao: Auditoria completa pré-deploy
 ╚══════════════════════════════════════════════╝
 ```
 
-## 7 DIMENSÕES
+## 8 DIMENSÕES
 
 ```
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -20,6 +20,11 @@ descricao: Auditoria completa pré-deploy
   ▶ Headline para o scroll? {✓/✗}
   ▶ Gatilhos ativados? {✓/✗}
   ▶ CTA claro? {✓/✗}
+
+🎁 OFERTA
+  ▶ Cada bônus resolve uma objeção? {✓/✗}
+  ▶ Valor, preço riscado e escassez têm base real? {✓/✗}
+  ▶ Links de pagamento, bump e upsell testados? {✓/✗}
 
 🎨 UI
   ▶ Contraste WCAG AA? {✓/✗}
