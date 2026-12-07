@@ -93,8 +93,9 @@ Transição:
 → `nome_produto` + `transformacao`
 *Gary Halbert sempre aqui — questiona se vago.*
 
-**P5:** `Entregáveis e bônus — uma linha cada.`
+**P5:** `Entregáveis e bônus — uma linha cada, com a objeção que cada bônus resolve.`
 → `entregaveis` + `bonus`
+*Monte a oferta com `.claude/skills/oferta-irrecusavel/SKILL.md`.*
 
 **P6:** `Preço? Tem preço original para riscar?`
 → `preco` + `preco_original`

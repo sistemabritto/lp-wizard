@@ -23,6 +23,8 @@ Leia os 3 agentes do Squad Conteúdo:
 ```
 
 Leia `docs/PRD.md` e `.claude/skills/copy-framework/SKILL.md`.
+Antes da seção 1, feche a oferta com `.claude/skills/oferta-irrecusavel/SKILL.md` (`docs/OFERTA.md`).
+Se `docs/OFERTA.md` já existe, use-o.
 
 ```
 ✍️ John Caples: PRD carregado. 15 seções. ~20 minutos.
